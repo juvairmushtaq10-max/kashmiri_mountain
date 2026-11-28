@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Beautiful Kashmir</title>
+
+    <style>
+        /* Main website styling */
+        body {
+            background-color: #e6f2ff;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            color: black;
+        }
+
+        /* Navigation bar */
+        nav {
+            background-color: #222;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        /* Headings */
+        h1 {
+            color: darkblue;
+        }
+
+        h2 {
+            color: darkgreen;
+        }
+
+        p {
+            color: darkgreen;
+            font-size: 18px;
+        }
+
+        /* Mountain image */
+        img {
+            width: 100%;
+            max-width: 500px;
+            height: auto;
+            border-radius: 12px;
+        }
+
+        /* Buttons */
+        button {
+            padding: 10px 18px;
+            margin: 8px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        button:hover {
+            opacity: 0.8;
+        }
+
+        /* Sections */
+        section {
+            padding: 25px;
+            margin: 15px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #222;
+            color: white;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Home section -->
+    <section id="home">
+
+        <h1>Welcome to My Website</h1>
+
+        <h2>Beautiful Mountains of Kashmir</h2>
+
+        <img src="images/mountain.jpeg.jpeg"
+             alt="Beautiful mountains of Kashmir">
+
+        <p>
+            Welcome to my website.
+            Explore the natural beauty of Kashmir.
+        </p>
+
+        <button onclick="showMessage()">
+            Click Me
+        </button>
+
+    </section>
+
+    <!-- Background colour buttons -->
+    <section>
+
+        <h2>Change Background Colour</h2>
+
+        <button onclick="changeBlue()">Blue</button>
+
+        <button onclick="changeGreen()">Green</button>
+
+        <button onclick="changePink()">Pink</button>
+
+        <button onclick="resetBackground()">Reset</button>
+
+    </section>
+
+    <!-- Dark and Light mode -->
+    <section>
+
+        <h2>Website Appearance</h2>
+
+        <button onclick="darkMode()">Dark Mode</button>
+
+        <button onclick="lightMode()">Light Mode</button>
+
+    </section>
+
+    <!-- About section -->
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <p>
+            Hello! Welcome to my personal website.
+            I am learning HTML, CSS and JavaScript.
+            I love technology and the beauty of Kashmir.
+        </p>
+
+    </section>
+
+    <!-- Contact section -->
+    <section id="contact">
+
+        <h2>Contact</h2>
+
+        <p>You can contact me here.</p>
+
+        <p>Email: juvairmushtaq10@gmail.com</p>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p style="color:white;">
+            © 2026 My Kashmir Website
+        </p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+
+        function showMessage() {
+            alert("Welcome to my website!");
+        }
+
+        function changeBlue() {
+            document.body.style.backgroundColor = "blue";
+        }
+
+        function changeGreen() {
+            document.body.style.backgroundColor = "green";
+        }
+
+        function changePink() {
+            document.body.style.backgroundColor = "pink";
+        }
+
+        function resetBackground() {
+            document.body.style.backgroundColor = "#87CEEB";
+        }
+
+        function darkMode() {
+            document.body.style.backgroundColor = "#222";
+            document.body.style.color = "white";
+        }
+
+        function lightMode() {
+            document.body.style.backgroundColor = "white";
+            document.body.style.color = "black";
+        }
+
+    </script>
+
+</body>
+</html>
